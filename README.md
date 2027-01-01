@@ -4,6 +4,8 @@
 
 MSc Aerospace Engineering (Institute of Space Technology). Open to remote roles and relocation to the UAE, Saudi Arabia, Hong Kong, Malaysia, Canada and the UK.
 
+**Portfolio:** [umairkhan-dev.vercel.app](https://umairkhan-dev.vercel.app)
+
 ### Tech stack
 
 - **Frontend:** JavaScript (ES6+), TypeScript, React, Next.js, Tailwind CSS, HTML5, CSS3
@@ -22,5 +24,6 @@ MSc Aerospace Engineering (Institute of Space Technology). Open to remote roles 
 
 ### Contact
 
+- Portfolio: [umairkhan-dev.vercel.app](https://umairkhan-dev.vercel.app)
 - Email: umairkhan152024@gmail.com
 - LinkedIn: [linkedin.com/in/umair-k-943b333b4](https://www.linkedin.com/in/umair-k-943b333b4)
